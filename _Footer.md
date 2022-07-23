@@ -1,0 +1,1 @@
+This documentation is a **work in progress**. For hints you can click on the question marks on the settings page of the plugin.
