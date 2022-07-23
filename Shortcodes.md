@@ -19,7 +19,7 @@ QMean has 2 shortcodes. One for showing search form and the other for Did You Me
 - **input_style**: CSS stlye like "padding: 0 0 15px 0; background-color:#1a1a1a"
 - **button_style**: CSS stlye like "padding: 0 0 15px 0; background-color:#1a1a1a"
 
-#### Example:
+#### Example
 `[qmean areas="posts_title, post_metas" post_types="post, product" icon="yes" placeholder="Type to search" button_bg="#1a1a1a" button_height="40px" button_width="40px" form_class="" input_class="" button_class=""  form_style="" input_style="" button_style=""]`
 
 
